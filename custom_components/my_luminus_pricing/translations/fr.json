@@ -10,21 +10,28 @@
 			"cannot_connect": "Échec de la connexion",
 			"invalid_auth": "Authentification invalide",
 			"invalid_settings": "Paramètres invalides",
+			"invalid_callback": "URL de callback invalide - aucun code d'autorisation trouvé",
+			"state_mismatch": "Erreur de sécurité - veuillez réessayer",
 			"unknown": "Erreur inattendue"
 		},
 		"step": {
 			"user": {
-				"title": "My Luminus - Ajouter un appareil",
+				"title": "My Luminus - Connexion"
+			},
+			"auth": {
+				"title": "My Luminus - Autorisation",
+				"description": "1. Ouvrez cette URL dans votre navigateur pour vous connecter à Luminus:\n\n{auth_url}\n\n2. Après la connexion, vous serez redirigé vers une URL commençant par `https://www.luminus.be/myluminus/auth/callback?code=...`\n\n3. Copiez et collez cette URL complète ci-dessous.",
 				"data": {
-					"password": "Mot de passe",
-					"username": "Nom d'utilisateur (e-mail)"
+					"callback_url": "URL de callback (collez l'URL de redirection complète ici)"
 				}
 			},
 			"reconfigure": {
-				"data": {
-					"password": "Mot de passe",
-					"username": "Nom d'utilisateur (e-mail)"
-				}
+				"title": "Se reconnecter à Luminus",
+				"description": "Votre session Luminus a expiré. Veuillez vous reconnecter."
+			},
+			"settings": {
+				"title": "Sélectionner les tarifs",
+				"description": "Sélectionnez un tarif pour chaque numéro EAN."
 			}
 		}
 	},
