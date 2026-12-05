@@ -8,26 +8,28 @@
     },
     "error": {
       "cannot_connect": "Failed to connect",
-      "invalid_auth": "Invalid authentication",
+      "invalid_auth": "Invalid authentication - session cookies are expired or incorrect",
       "invalid_settings": "Invalid settings",
       "unknown": "Unexpected error"
     },
     "step": {
-      "user": {
-        "title": "My Luminus - Add device",
-        "data": {          
-          "password": "Password",
-          "username": "Username"
+      "cookies": {
+        "title": "My Luminus - Session cookies",
+        "description": "1. Open https://www.luminus.be/myluminus/nl in your browser and log in.\n2. Open F12 → Application → Cookies → https://www.luminus.be\n3. Copy the values of `Luminus-Session`, `__session__0` and `__session__1` below.",
+        "data": {
+          "Luminus-Session": "Luminus-Session cookie",
+          "__session__0": "__session__0 cookie",
+          "__session__1": "__session__1 cookie (optional)"
         }
       },
       "reconfigure": {
-		  "title": "Select meter rates",
-		  "description": "Select a rate for each EAN number."
+        "title": "Re-authenticate with Luminus",
+        "description": "Your Luminus session has expired. Please log in again and paste the new cookies."
       },
-	  "settings": {
-		  "title": "Select meter rates",
-		  "description": "Select a rate for each EAN number."
-	  }
+      "settings": {
+        "title": "Select meter rates",
+        "description": "Select a rate for each EAN number."
+      }
     }
   }, 
   "entity": {
@@ -76,6 +78,12 @@
 		"dual_exclusive_night": "Dual exclusive night",
 		"single_exclusive_night": "Single exclusive night"
       }
+    }
+  },
+  "issues": {
+    "session_expired": {
+      "title": "Luminus session expired",
+      "description": "Your Luminus session cookies have expired. Click 'Reconfigure' on the integration to paste new cookies."
     }
   }
 }

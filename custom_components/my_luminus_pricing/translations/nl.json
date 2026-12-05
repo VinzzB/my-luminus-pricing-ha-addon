@@ -8,21 +8,21 @@
 		},
 		"error": {
 			"cannot_connect": "Kan geen verbinding maken",
-			"invalid_auth": "Authenticatie mislukt",
+			"invalid_auth": "Authenticatie mislukt - cookies zijn verlopen of incorrect",
 			"invalid_settings": "Ongeldige configuratie",
 			"unknown": "Onbehandelde fout"
 		},
 		"step": {
-			"user": {
-				"title": "My Luminus - apparaat toevoegen",
+			"cookies": {
+				"title": "My Luminus - Session cookies",
+				"description": "1. Open https://www.luminus.be/myluminus/nl in je browser en log in.\n2. Open F12 → Applicatie → Cookies → https://www.luminus.be\n3. Klik rechts → 'Copy all as header string' of kopieer alle cookies als één string en plak hieronder.",
 				"data": {
-					"password": "Wachtwoord",
-					"username": "Gebruikersnaam (e-mail)"
+					"cookie_string": "Cookie string (plak hier alle cookies)"
 				}
 			},
 			"reconfigure": {
-				"title": "Selecteer tarieven",
-				"description": "Selecteer een tafief voor elk EAN nummer."
+				"title": "Opnieuw inloggen bij Luminus",
+				"description": "Je Luminus sessie is verlopen. Log opnieuw in en plak de nieuwe cookies."
 			},
 			"settings": {
 				"title": "Selecteer tarieven",
@@ -94,6 +94,12 @@
 		"dual_exclusive_night": "Tweevoudig exclusief nacht",
 		"single_exclusive_night": "Enkelvoudig exclusief nacht"
       }
+    }
+  },
+  "issues": {
+    "session_expired": {
+      "title": "Luminus sessie verlopen",
+      "description": "Je Luminus sessie cookies zijn verlopen. Klik op 'Herconfigureren' bij de integratie om nieuwe cookies in te voeren."
     }
   }
 }
